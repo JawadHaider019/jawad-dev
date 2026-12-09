@@ -5,40 +5,34 @@ export const profileData = {
   email: 'jawadhaider7168@gmail.com',
   phone: '+92 320 5917168',
   whatsapp: 'https://wa.me/923205917168',
-  experience: '2+ Years Experience',
-  birthday: 'Chakwal, Pakistan',
-  location: 'Satellite Town, Rawalpindi, Pakistan',
-  social: {
-    linkedin: 'https://www.linkedin.com/in/jawad-haider7168/',
-    whatsapp: 'https://wa.me/923205917168',
-  },
+  location: 'Dhako Road, Street 17, Chakwal',
 }
 
 export const aboutData = {
   description: [
-    'Full-Stack Developer with 2 years of experience building modern web applications using React.js, Node.js, Express.js, MongoDB, and MySQL.',
-    'Proven ability to develop scalable eCommerce platforms, ride-sharing systems, and administrative dashboards with a focus on performance, security, and user experience. Strong problem-solving skills and a passion for delivering clean, efficient, and business-focused software solutions.',
+    'Full-Stack Developer with 2+ years of experience building production web applications, marketplaces, eCommerce stores, and CMS/CRM portals using Next.js, React.js, Node.js, Express.js, PostgreSQL (Prisma), and MongoDB.',
+    'Experienced in end-to-end delivery from responsive Tailwind CSS & Motion/GSAP interfaces to scalable REST APIs, real-time features, and production deployments across Vercel, Render, Hostinger, IONOS, and Strato (both VPS and managed hosting).',
   ],
   services: [
     {
       icon: 'Code',
       title: 'Full-Stack Development',
-      description: 'Building scalable web applications, eCommerce platforms, and admin dashboards using MERN stack & MySQL.',
+      description: 'Building scalable web platforms, marketplaces, eCommerce stores, and CMS/CRM portals with Next.js, React.js, Node.js, Express.js, PostgreSQL, Prisma, and MongoDB.',
     },
     {
       icon: 'Smartphone',
       title: 'Frontend & Responsive UI/UX',
-      description: 'Crafting pixel-perfect, responsive interfaces and modern animations with React.js, Tailwind CSS, and Framer Motion.',
+      description: 'Crafting pixel-perfect, GDPR-compliant, responsive interfaces and smooth animations with Next.js, React.js, Tailwind CSS, Motion/Framer Motion, and GSAP.',
     },
     {
       icon: 'Zap',
       title: 'RESTful API & Backend Systems',
-      description: 'Designing and integrating robust REST APIs, microservices, databases, and third-party services.',
+      description: 'Designing and integrating secure REST APIs, PostgreSQL & MongoDB schemas, Stripe payments, real-time Socket.io workflows, and automated email systems.',
     },
     {
       icon: 'PenTool',
-      title: 'Performance & Optimization',
-      description: 'Optimizing web application speed, accessibility, security, and cross-device compatibility.',
+      title: 'Cloud, VPS & Server Deployment',
+      description: 'Deploying, configuring, and optimizing production apps across Vercel, Render, Hostinger, IONOS, and Strato (VPS & non-VPS hosting) with SSL, domains, and performance tuning.',
     },
   ],
 }
@@ -49,7 +43,6 @@ export const resumeData = {
       title: 'Bachelor of Information Technology',
       period: '2021 — 2025',
       institution: 'University of Chakwal',
-      location: 'Chakwal, Pakistan',
       description:
         'Focused on web technologies, database management, software architecture, and full-stack software development.',
     },
@@ -57,7 +50,6 @@ export const resumeData = {
       title: 'Intermediate in Computer Science',
       period: '2019 — 2021',
       institution: 'Royal College of Science',
-      location: 'Chakwal, Pakistan',
       description: 'Studied computer science fundamentals, programming concepts, mathematics, and analytical logic.',
     },
   ],
@@ -65,18 +57,23 @@ export const resumeData = {
     {
       title: 'Full Stack Developer — Webmavien',
       period: 'Aug 2025 — Present',
+      startDate: '2025-08',
       description:
-        'Developed and maintained eCommerce websites and business web portals using modern frontend and backend technologies. Built features including product management, user authentication, order processing, and administrative dashboards. Designed and integrated RESTful APIs, databases, and third-party services.',
+        'Developed and maintained full-stack marketplaces, insurance calculators, corporate websites, eCommerce platforms, and CMS/CRM admin portals using Next.js, React.js, Node.js, Express.js, PostgreSQL (Prisma), and MongoDB. Managed production deployments, domains, SSL, and server configurations across Vercel, Render, Hostinger, IONOS, and Strato (VPS and shared hosting).',
     },
     {
       title: 'Frontend Developer — RidenTech',
-      period: 'Jan 2025 — July 2025',
+      period: 'Jan 2025 — June 2025',
+      startDate: '2025-01',
+      endDate: '2025-06',
       description:
         'Developed and maintained responsive web applications and admin dashboards using React.js, Tailwind CSS, and Framer Motion. Built reusable UI components, implemented modern animations, and converted Figma designs into pixel-perfect interfaces.',
     },
     {
-      title: 'Web Developer Intern — Itimium Business Solutions',
+      title: 'Frontend Developer — Itimium Business Solutions',
       period: 'July 2024 — Dec 2024',
+      startDate: '2024-07',
+      endDate: '2024-12',
       description:
         'Learned frontend development from HTML, CSS, and JavaScript to building modern web applications with React.js and Tailwind CSS. Developed responsive UI/UX, built reusable components, integrated REST APIs, and strengthened Git and teamwork skills.',
     },
@@ -96,13 +93,14 @@ export const resumeData = {
     },
   ],
   skills: [
-    { name: 'React.js & Next.js', level: 95 },
+    { name: 'Next.js & React.js', level: 95 },
     { name: 'Node.js & Express.js', level: 90 },
     { name: 'JavaScript (ES6+) & HTML5/CSS3', level: 95 },
-    { name: 'MongoDB & MySQL', level: 85 },
-    { name: 'Tailwind CSS & Framer Motion', level: 95 },
+    { name: 'PostgreSQL, Prisma & MongoDB', level: 90 },
+    { name: 'Tailwind CSS, Motion & GSAP', level: 95 },
     { name: 'RESTful APIs & Backend Architecture', level: 90 },
-    { name: 'Git, Postman, Vercel & Render', level: 85 },
+    { name: 'Deployment & Servers: Vercel, Render, Hostinger, IONOS & Strato (VPS / Shared)', level: 90 },
+    { name: 'Git, Postman & Production DevOps', level: 85 },
   ],
 }
 
@@ -110,12 +108,39 @@ export const portfolioData = {
   categories: ['all', 'fullstack', 'frontend'],
   projects: [
     {
+      title: 'CVB-Office – Digital Rental Management Platform',
+      category: 'fullstack',
+      image: '/cvb-office.png',
+      description:
+        'Official landing page, CMS, and CRM lead-management platform for CVB-Office by the Caravan-Vermieter-Bund (CVB). Built with Next.js 15, React 19, Tailwind CSS v4, Motion, and a Node.js/Express REST API backed by PostgreSQL & Prisma ORM. Features an interactive pricing calculator, QR-code pre-briefing workflows, admin CMS/CRM portal, rate limiting, and automated email alerts.',
+      tech: ['Next.js', 'React.js', 'Tailwind CSS', 'Motion', 'Node.js', 'Express.js', 'PostgreSQL', 'Prisma'],
+      liveUrl: 'https://cvb-office.de/',
+    },
+    {
+      title: 'CVB Insurance – SelbstfahrerVermietversicherung.online',
+      category: 'fullstack',
+      image: '/cvb-insurance.png',
+      description:
+        'Specialized self-drive rental insurance platform and live tariff calculator for motorhomes and caravans by the Caravan-Vermieter-Bund (CVB). Built with Next.js 16, React 19, Tailwind CSS v4, Motion, Node.js, Express.js, and PostgreSQL. Features real-time CVB-Plus, CVB-Premium, and CVB-Flex rate calculations, plan comparisons, QR code integration, and quote inquiry workflows.',
+      tech: ['Next.js', 'React.js', 'Tailwind CSS', 'Motion', 'Node.js', 'Express.js', 'PostgreSQL'],
+      liveUrl: 'https://selbstfahrervermietversicherung.online/',
+    },
+    {
+      title: 'DS-Caravaning GmbH – Corporate Portal',
+      category: 'frontend',
+      image: '/ds-caravaning.png',
+      description:
+        'Static, GDPR-compliant corporate showcase for DS-Caravaning GmbH, highlighting specialized motorhome and caravan rental initiatives across Germany. Built with Next.js 15 (static export), React 19, Tailwind CSS v4, and Motion with zero runtime tracking or external font requests.',
+      tech: ['Next.js', 'React.js', 'Tailwind CSS', 'Motion'],
+      liveUrl: 'https://ds-caravaning.de/',
+    },
+    {
       title: 'Campuna – Camping Marketplace',
       category: 'fullstack',
       image: '/campuna.png',
       description:
-        'Developing and maintaining a full-stack camping marketplace using React.js, Node.js, Express.js, MongoDB, and Tailwind CSS. Features product listings, advanced search & filtering, authentication, messaging, favorites, booking workflows, and admin dashboard.',
-      tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
+        'Full-stack camping marketplace for buying, selling, and renting motorhomes, caravans, gear, and campsites across Germany. Built with Next.js 16, React 19, Tailwind CSS, Framer Motion, Node.js, Express.js, Prisma, and PostgreSQL. Features advanced search & filtering, real-time messaging with Socket.io, Stripe payments, favorites, booking workflows, and an admin dashboard.',
+      tech: ['Next.js', 'Tailwind CSS', 'Framer Motion', 'Node.js', 'Express.js', 'PostgreSQL', 'Prisma'],
       liveUrl: 'https://campuna.de/',
     },
     {
@@ -130,12 +155,12 @@ export const portfolioData = {
     },
 
     {
-      title: 'WebMavine – Corporate Website',
-      category: 'fullstack',
+      title: 'WebMavien – Corporate Website',
+      category: 'frontend',
       image: '/webmavien.png',
       description:
-        'Modern, high-performance corporate website using React.js, Tailwind CSS, and Framer Motion. Built interactive sections including case studies, testimonials, FAQs, animated statistics, and CTAs.',
-      tech: ['React.js', 'Tailwind CSS', 'Framer Motion', 'Node.js', 'Express.js', 'MongoDB'],
+        'Modern, high-performance corporate website built with Next.js 16, React 19, Tailwind CSS v4, and Framer Motion. Features interactive case studies, service showcases, blog, testimonials, FAQs, and Calendly booking integration.',
+      tech: ['Next.js', 'React.js', 'Tailwind CSS', 'Framer Motion'],
       liveUrl: 'https://webmavien.com/',
     },
     {
@@ -143,8 +168,8 @@ export const portfolioData = {
       category: 'fullstack',
       image: '/estimatehub.png',
       description:
-        'Full-service construction estimating web platform delivering bid-ready quantity takeoffs and CSI MasterFormat cost estimates for general contractors, subcontractors, developers, and owners. Built with React.js, Tailwind CSS, Framer Motion, and EmailJS. Features transparent pricing packages, trade category showcases (MEP, Concrete, Structural, Civil), auditable takeoff workflow, and an interactive quote request system with file upload and cloud storage link integration.',
-      tech: ['React.js', 'Tailwind CSS', 'Framer Motion', 'Node.js', 'Express.js', 'EmailJs'],
+        'Full-service construction estimating web platform delivering bid-ready quantity takeoffs and CSI MasterFormat cost estimates for general contractors, subcontractors, developers, and owners. Built with Next.js, React, Tailwind CSS, Motion, Node.js, Express.js, and Nodemailer. Features transparent pricing packages, trade category showcases (MEP, Concrete, Structural, Civil), and an interactive quote request system with file upload.',
+      tech: ['Next.js', 'Tailwind CSS', 'Motion', 'Node.js', 'Express.js', 'Nodemailer'],
       liveUrl: 'https://estimatehub.org/',
     },
     {
@@ -161,8 +186,8 @@ export const portfolioData = {
       category: 'frontend',
       image: '/ridentech.png',
       description:
-        'Official corporate website for Ridentech built with a modern and responsive user interface, optimized for performance, accessibility, and cross-device compatibility.',
-      tech: ['React.js', 'Tailwind CSS', 'Framer Motion'],
+        'Official corporate website for Ridentech built with React.js, Tailwind CSS, and GSAP animations, optimized for performance, accessibility, and cross-device compatibility.',
+      tech: ['React.js', 'Tailwind CSS', 'GSAP'],
       liveUrl: 'https://ridentech.vercel.app/',
     },
     {
@@ -170,8 +195,8 @@ export const portfolioData = {
       category: 'frontend',
       image: '/ridenonline.png',
       description:
-        'Responsive ride-sharing platform enabling users to book and manage rides online with trip management, authentication flows, and dynamic REST API integration.',
-      tech: ['React.js', 'Tailwind CSS', 'Framer Motion', 'REST API'],
+        'Responsive ride-sharing platform enabling users to book and manage rides online with Google Maps integration, trip management, authentication flows, and dynamic REST API integration.',
+      tech: ['React.js', 'Tailwind CSS', 'Framer Motion', 'Google Maps API', 'REST API'],
       liveUrl: 'https://ridenonline.vercel.app/',
     },
     {
@@ -179,8 +204,8 @@ export const portfolioData = {
       category: 'frontend',
       image: '/ridenadmin.png',
       description:
-        'Modern, responsive admin dashboard for managing users, drivers, rides, bookings, and platform operations with analytics, data tables, search, filtering, and role-based interfaces.',
-      tech: ['React.js', 'Tailwind CSS', 'REST API'],
+        'Modern, responsive admin dashboard for managing users, drivers, rides, bookings, and platform operations with Recharts analytics, data tables, search, filtering, and role-based interfaces.',
+      tech: ['React.js', 'Tailwind CSS', 'Framer Motion', 'Recharts', 'REST API'],
       liveUrl: 'https://ridenadmin.vercel.app/',
     },
     {
@@ -217,21 +242,35 @@ export const contactData = {
   email: 'jawadhaider7168@gmail.com',
   phone: '+92 320 5917168',
   whatsapp: 'https://wa.me/923205917168',
-  location: 'Satellite Town, Rawalpindi, 43600, Pakistan',
+  location: 'Dhako Road, Street 17, Chakwal, Pakistan',
   mapEmbedUrl:
-    'https://maps.google.com/maps?q=D-172%20D%20Block%20Satellite%20Town%20Rawalpindi%20Pakistan&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    'https://maps.google.com/maps?q=Dhako%20Road%20Street%2017%20Chakwal%20Pakistan&t=&z=15&ie=UTF8&iwloc=&output=embed',
 }
 
-export const blogData = {
-  posts: [] as Array<{
-    title: string
-    category: string
-    date: string
-    readTime: string
-    image: string
-    excerpt: string
-    tags: string[]
-    slug: string
-  }>,
+/**
+ * Calculates total worked experience in years and months up to `referenceDate` (inclusive of start/end months).
+ */
+export function getTotalExperienceLabel(referenceDate: Date = new Date()): string {
+  const currentYear = referenceDate.getFullYear()
+  const currentMonth = referenceDate.getMonth() + 1
+
+  const totalMonths = resumeData.experience.reduce((sum, role) => {
+    const [startYear, startMonth] = role.startDate.split('-').map(Number)
+    const [endYear, endMonth] = role.endDate
+      ? role.endDate.split('-').map(Number)
+      : [currentYear, currentMonth]
+
+    const months = (endYear - startYear) * 12 + (endMonth - startMonth) + 1
+    return sum + Math.max(0, months)
+  }, 0)
+
+  const years = Math.floor(totalMonths / 12)
+  const months = totalMonths % 12
+
+  const parts: string[] = []
+  if (years > 0) parts.push(`${years} ${years === 1 ? 'Year' : 'Years'}`)
+  if (months > 0) parts.push(`${months} ${months === 1 ? 'Month' : 'Months'}`)
+
+  return parts.join(' ') || '0 Months'
 }
 

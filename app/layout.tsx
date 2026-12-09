@@ -11,7 +11,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: 'Jawad Haider - Full-Stack Developer',
-  description: 'Portfolio of Jawad Haider, a Full-Stack Developer specializing in React.js, Node.js, Express.js, MongoDB, MySQL, and modern web applications.',
+  description: 'Portfolio of Jawad Haider, a Full-Stack Developer specializing in Next.js, React.js, Node.js, Express.js, PostgreSQL, Prisma, MongoDB, and cloud/VPS deployments.',
   icons: {
     icon: '/icon.svg',
     apple: '/icon.svg',
