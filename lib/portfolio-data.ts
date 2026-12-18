@@ -222,8 +222,8 @@ export const portfolioData = {
       category: 'fullstack',
       image: '/natualbliss.png',
       description:
-        "Pakistan's first all-natural personal care brand e-commerce platform. Built with React.js, Node.js, Express.js, MongoDB, and Tailwind CSS. Features handcrafted organic product showcases, brand storytelling, pure ingredient highlighting, and responsive shopping interface.",
-      tech: ['React.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB'],
+        'Full-stack e-commerce platform and admin portal for Natura Bliss, a Pakistani cold-pressed oils and herbal skincare brand. Built with React.js, Vite, Tailwind CSS, Framer Motion, and GSAP animations, backed by a Node.js, Express.js, and MongoDB API with Cloudinary media management. Features SEO/GEO prerendering, product and category showcases, Cash on Delivery checkout, PDF/Excel order exports, and a Chart.js admin dashboard.',
+      tech: ['React.js', 'Tailwind CSS', 'Framer Motion', 'GSAP', 'Node.js', 'Express.js', 'MongoDB', 'Cloudinary'],
       liveUrl: 'https://naturabliss.pk/',
     },
     {
@@ -281,5 +281,12 @@ export function getTotalExperienceLabel(referenceDate: Date = new Date()): strin
   if (months > 0) parts.push(`${months} ${months === 1 ? 'Month' : 'Months'}`)
 
   return parts.join(' ') || '0 Months'
+}
+
+/**
+ * Formats the shipped project count dynamically from `portfolioData.projects`.
+ */
+export function getShippedProjectsLabel(): string {
+  return `${portfolioData.projects.length}+ Shipped`
 }
 

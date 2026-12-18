@@ -1,5 +1,5 @@
 import { PenTool, Code, Smartphone, Zap } from 'lucide-react'
-import { aboutData, getTotalExperienceLabel } from '@/lib/portfolio-data'
+import { aboutData, getShippedProjectsLabel, getTotalExperienceLabel } from '@/lib/portfolio-data'
 import { GlassSpotlight } from '@/components/glass-spotlight'
 
 const iconMap = {
@@ -16,7 +16,7 @@ interface AboutSectionProps {
 export function AboutSection({ data = aboutData }: AboutSectionProps) {
   const highlights = [
     { label: 'Experience', value: getTotalExperienceLabel() },
-    { label: 'Production Apps', value: '14+ Shipped' },
+    { label: 'Production Apps', value: getShippedProjectsLabel() },
     { label: 'Core Stack', value: 'Next.js · Node · SQL' },
   ]
 
