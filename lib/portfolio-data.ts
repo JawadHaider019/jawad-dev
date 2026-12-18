@@ -108,6 +108,15 @@ export const portfolioData = {
   categories: ['all', 'fullstack', 'frontend'],
   projects: [
     {
+      title: 'Dog-Camper – Dog-Friendly Motorhome Rental Platform',
+      category: 'fullstack',
+      image: '/dog-camper.png',
+      description:
+        'Full-stack dog-friendly motorhome and caravan rental platform for Dog-Camper (DS-Caravaning GmbH) featuring cinematic scroll-driven animations. Built with Next.js 15, React 19, Tailwind CSS v4, Motion, Lenis smooth scrolling, and an Express.js + PostgreSQL API with Sharp WebP image compression. Includes a pinned multi-screen hero animation, curtain footer stage, fleet showcases, seasonal pricing and availability calendars, a Ratgeber blog, and a role-based admin CMS with restore points.',
+      tech: ['Next.js', 'React.js', 'Tailwind CSS', 'Motion', 'Lenis', 'Node.js', 'Express.js', 'PostgreSQL'],
+      liveUrl: 'https://dog-camper.de/',
+    },
+    {
       title: 'CVB-Office – Digital Rental Management Platform',
       category: 'fullstack',
       image: '/cvb-office.png',
